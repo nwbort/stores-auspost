@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T21:07:03Z",
+  "generated_at": "2026-12-03T02:19:25Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5791,
+  "count": 5794,
   "count_by_type": {
     "PO": 4140,
-    "UPL": 1523,
+    "UPL": 1526,
     "OS": 89,
     "DC": 39
   },
@@ -30342,6 +30342,56 @@
       ]
     },
     {
+      "id": "51767327_UPL",
+      "type": "UPL",
+      "name": "Bonnyrigg Plaza Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "100 Bonnyrigg Ave",
+        "line2": null,
+        "suburb": "BONNYRIGG",
+        "state": "NSW",
+        "postcode": "2177",
+        "country": "Australia"
+      },
+      "lat": -33.88651461,
+      "lon": 150.8880751,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "227643_PO",
       "type": "PO",
       "name": "Bonnyrigg Post Office",
@@ -35618,6 +35668,7 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
+        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
@@ -99968,6 +100019,58 @@
       ]
     },
     {
+      "id": "500033_DC",
+      "type": "DC",
+      "name": "Winnellie Business Centre Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Parcel Locker 80",
+        "line2": null,
+        "suburb": "WINNELLIE",
+        "state": "NT",
+        "postcode": "0820",
+        "country": "Australia"
+      },
+      "lat": -12.42706586,
+      "lon": 130.86460054,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "OPEN_AFTER_500PM_WEEKDAYS",
+        "OPEN_BEFORE_900AM_WEEKDAYS",
+        "OPEN_SATURDAY"
+      ]
+    },
+    {
       "id": "36850167_UPL",
       "type": "UPL",
       "name": "Winnellie Business Centre Parcel Locker",
@@ -100015,58 +100118,6 @@
       },
       "services": [
         "PARCEL_COLLECT"
-      ]
-    },
-    {
-      "id": "500033_DC",
-      "type": "DC",
-      "name": "Winnellie Business Centre Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "Parcel Locker 80",
-        "line2": null,
-        "suburb": "WINNELLIE",
-        "state": "NT",
-        "postcode": "0820",
-        "country": "Australia"
-      },
-      "lat": -12.42689355,
-      "lon": 130.86487105,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "OPEN_AFTER_500PM_WEEKDAYS",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY"
       ]
     },
     {
@@ -107125,7 +107176,7 @@
       "id": "400007_PO",
       "type": "PO",
       "name": "Hamilton Portside Parcels Post Office",
-      "phone": "(07) 3002 5073",
+      "phone": "13 13 18",
       "fax": null,
       "address": {
         "line1": "35a Hercules St",
@@ -113355,6 +113406,56 @@
       },
       "lat": -27.5240293,
       "lon": 152.981,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "90313467_UPL",
+      "type": "UPL",
+      "name": "Oxley BP Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "945 Oxley Rd",
+        "line2": null,
+        "suburb": "OXLEY",
+        "state": "QLD",
+        "postcode": "4075",
+        "country": "Australia"
+      },
+      "lat": -27.55307934,
+      "lon": 152.9789776,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -121355,7 +121456,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "PARCEL_PICKUP_OUTSIDE_STANDARD_HOURS",
         "POST_BILL_PAY",
@@ -123883,6 +123983,7 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
+        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -144481,8 +144582,8 @@
         "postcode": "4551",
         "country": "Australia"
       },
-      "lat": -26.79983456,
-      "lon": 153.0631784,
+      "lat": -26.79983507,
+      "lon": 153.06317963,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -167256,14 +167357,8 @@
           "open": "08:30",
           "close": "17:30"
         },
-        "SAT": {
-          "open": "09:00",
-          "close": "15:30"
-        },
-        "SUN": {
-          "open": "09:00",
-          "close": "17:30"
-        }
+        "SAT": null,
+        "SUN": null
       },
       "services": [
         "100_POINT_CHECK_VERIFICATION",
@@ -182970,7 +183065,6 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -184941,6 +185035,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -210215,6 +210310,56 @@
       ]
     },
     {
+      "id": "68366827_UPL",
+      "type": "UPL",
+      "name": "Launceston Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "69 Wellington St",
+        "line2": null,
+        "suburb": "LAUNCESTON",
+        "state": "TAS",
+        "postcode": "7250",
+        "country": "Australia"
+      },
+      "lat": -41.44025549,
+      "lon": 147.1373696,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "735568_PO",
       "type": "PO",
       "name": "Newstead Post Office",
@@ -213788,6 +213933,56 @@
       },
       "lat": -41.17994745,
       "lon": 146.3628706,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "46951118_UPL",
+      "type": "UPL",
+      "name": "Devonport Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "22 Formby Rd",
+        "line2": null,
+        "suburb": "DEVONPORT",
+        "state": "TAS",
+        "postcode": "7310",
+        "country": "Australia"
+      },
+      "lat": -41.18740049,
+      "lon": 146.361751,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -230217,56 +230412,6 @@
       ]
     },
     {
-      "id": "43624397_UPL",
-      "type": "UPL",
-      "name": "Darebin PDC Preston Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "61-63 Gower St",
-        "line2": null,
-        "suburb": "PRESTON",
-        "state": "VIC",
-        "postcode": "3072",
-        "country": "Australia"
-      },
-      "lat": -37.74448348,
-      "lon": 145.0284316,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
-      ]
-    },
-    {
       "id": "333358_PO",
       "type": "PO",
       "name": "Gilberton Post Office",
@@ -243286,56 +243431,6 @@
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
-      ]
-    },
-    {
-      "id": "78421799_UPL",
-      "type": "UPL",
-      "name": "1601 Malvern Road Glen Iris Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "1601 Malvern Rd",
-        "line2": null,
-        "suburb": "GLEN IRIS",
-        "state": "VIC",
-        "postcode": "3146",
-        "country": "Australia"
-      },
-      "lat": -37.85419889,
-      "lon": 145.0514878,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
       ]
     },
     {
@@ -264633,6 +264728,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -280429,6 +280525,56 @@
         "POST_BILL_PAY",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "97058052_UPL",
+      "type": "UPL",
+      "name": "Congupna Post Office Parcel Locker",
+      "phone": "1800  422 406",
+      "fax": null,
+      "address": {
+        "line1": "3603 Katamatite-Shepparton Main Rd",
+        "line2": null,
+        "suburb": "CONGUPNA",
+        "state": "VIC",
+        "postcode": "3633",
+        "country": "Australia"
+      },
+      "lat": -36.30177048,
+      "lon": 145.4333524,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -323535,6 +323681,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -325984,8 +326131,8 @@
         "postcode": "6232",
         "country": "Australia"
       },
-      "lat": -33.31883003,
-      "lon": 115.71687084,
+      "lat": -33.3185148,
+      "lon": 115.7169513,
       "trading_hours": {
         "MON": {
           "open": "08:00",
@@ -336737,6 +336884,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
