@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T02:19:25Z",
+  "generated_at": "2026-12-04T04:20:07Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5794,
+  "count": 5796,
   "count_by_type": {
     "PO": 4140,
-    "UPL": 1526,
+    "UPL": 1528,
     "OS": 89,
     "DC": 39
   },
@@ -127196,6 +127196,56 @@
       ]
     },
     {
+      "id": "64691857_UPL",
+      "type": "UPL",
+      "name": "2237 Gold Coast Hwy Mermaid Beach Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "U 3",
+        "line2": "2237 Gold Coast Hwy",
+        "suburb": "MERMAID BEACH",
+        "state": "QLD",
+        "postcode": "4218",
+        "country": "Australia"
+      },
+      "lat": -28.058475,
+      "lon": 153.43846,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "81984607_UPL",
       "type": "UPL",
       "name": "2713 Gold Coast Highway Broadbeach Smart SPB",
@@ -185035,7 +185085,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -199474,7 +199523,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -203763,6 +203811,56 @@
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "78649415_UPL",
+      "type": "UPL",
+      "name": "Sandy Bay Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "142 Sandy Bay Rd",
+        "line2": null,
+        "suburb": "SANDY BAY",
+        "state": "TAS",
+        "postcode": "7005",
+        "country": "Australia"
+      },
+      "lat": -42.89360684,
+      "lon": 147.3262163,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -213385,23 +213483,23 @@
       "lon": 146.40131624,
       "trading_hours": {
         "MON": {
-          "open": "09:00",
+          "open": "13:00",
           "close": "17:00"
         },
         "TUE": {
-          "open": "09:00",
+          "open": "13:00",
           "close": "17:00"
         },
         "WED": {
-          "open": "09:00",
+          "open": "13:00",
           "close": "17:00"
         },
         "THU": {
-          "open": "09:00",
+          "open": "13:00",
           "close": "17:00"
         },
         "FRI": {
-          "open": "09:00",
+          "open": "13:00",
           "close": "17:00"
         },
         "SAT": null,
@@ -216374,23 +216472,23 @@
       "lon": 145.32488783,
       "trading_hours": {
         "MON": {
-          "open": "10:00",
+          "open": "09:00",
           "close": "17:30"
         },
         "TUE": {
-          "open": "10:00",
+          "open": "09:00",
           "close": "17:30"
         },
         "WED": {
-          "open": "10:00",
+          "open": "09:00",
           "close": "17:30"
         },
         "THU": {
-          "open": "10:00",
+          "open": "09:00",
           "close": "17:30"
         },
         "FRI": {
-          "open": "10:00",
+          "open": "09:00",
           "close": "17:30"
         },
         "SAT": null,
@@ -216408,6 +216506,7 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_AFTER_500PM_WEEKDAYS",
+        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_INSTALLED",
@@ -323681,7 +323780,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -331616,7 +331714,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
