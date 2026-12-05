@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T04:20:07Z",
+  "generated_at": "2026-12-05T12:02:41Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5796,
+  "count": 5803,
   "count_by_type": {
     "PO": 4140,
-    "UPL": 1528,
+    "UPL": 1535,
     "OS": 89,
     "DC": 39
   },
@@ -11318,8 +11318,8 @@
       "id": "267864_PO",
       "type": "PO",
       "name": "Haberfield Post Office",
-      "phone": "(02) 9798 8068",
-      "fax": "(02)9798 8068",
+      "phone": "13 13 18",
+      "fax": null,
       "address": {
         "line1": "175 Ramsay St",
         "line2": null,
@@ -54495,7 +54495,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
@@ -123223,6 +123222,56 @@
       ]
     },
     {
+      "id": "48124705_UPL",
+      "type": "UPL",
+      "name": "1162 Pimpama-Jacobs Well Rd Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1162 Pimpama-Jacobs Well Rd",
+        "line2": null,
+        "suburb": "JACOBS WELL",
+        "state": "QLD",
+        "postcode": "4208",
+        "country": "Australia"
+      },
+      "lat": -27.78021048,
+      "lon": 153.3661466,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "435442_PO",
       "type": "PO",
       "name": "Jacobs Well CPA",
@@ -124989,6 +125038,56 @@
       ]
     },
     {
+      "id": "31206520_UPL",
+      "type": "UPL",
+      "name": "Lot 33 Masthead Way Hope Island Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Shop 2a",
+        "line2": "Lot 33 Masthead Way",
+        "suburb": "HOPE ISLAND",
+        "state": "QLD",
+        "postcode": "4212",
+        "country": "Australia"
+      },
+      "lat": -27.85331581,
+      "lon": 153.3614309,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "416022_PO",
       "type": "PO",
       "name": "Sanctuary Cove Post Office",
@@ -125046,6 +125145,106 @@
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "86763031_UPL",
+      "type": "UPL",
+      "name": "3 Swan Ln Mudgeeraba Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "3 Swan Lane",
+        "line2": null,
+        "suburb": "MUDGEERABA",
+        "state": "QLD",
+        "postcode": "4213",
+        "country": "Australia"
+      },
+      "lat": -28.07908534,
+      "lon": 153.3658362,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "42550002_UPL",
+      "type": "UPL",
+      "name": "555 BONOGIN ROAD SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "555 Bonogin Rd",
+        "line2": null,
+        "suburb": "BONOGIN",
+        "state": "QLD",
+        "postcode": "4213",
+        "country": "Australia"
+      },
+      "lat": -28.1422333,
+      "lon": 153.33472876,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -128311,6 +128510,56 @@
       ]
     },
     {
+      "id": "61757497_UPL",
+      "type": "UPL",
+      "name": "156 Townson Avenue Palm Beach  Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "156 Townson Ave",
+        "line2": null,
+        "suburb": "PALM BEACH",
+        "state": "QLD",
+        "postcode": "4221",
+        "country": "Australia"
+      },
+      "lat": -28.11619559,
+      "lon": 153.4653678,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:00"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "73310206_UPL",
       "type": "UPL",
       "name": "Elanora 19th Avenue Parcel Locker",
@@ -128587,6 +128836,56 @@
       ]
     },
     {
+      "id": "64926289_UPL",
+      "type": "UPL",
+      "name": "27-31 Currumbin Ck Rd Currmbin Wtrs Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Shop 9",
+        "line2": "27-31 Currumbin Creek Rd",
+        "suburb": "CURRUMBIN WATERS",
+        "state": "QLD",
+        "postcode": "4223",
+        "country": "Australia"
+      },
+      "lat": -28.14150317,
+      "lon": 153.4722733,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "435688_PO",
       "type": "PO",
       "name": "Currumbin Post Office",
@@ -128644,6 +128943,56 @@
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "80266660_UPL",
+      "type": "UPL",
+      "name": "455 Golden Four Drive Tugun Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Shop 2",
+        "line2": "455 Golden Four Dr",
+        "suburb": "TUGUN",
+        "state": "QLD",
+        "postcode": "4224",
+        "country": "Australia"
+      },
+      "lat": -28.14271057,
+      "lon": 153.4941031,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -148071,6 +148420,7 @@
       },
       "services": [
         "OPEN_BEFORE_900AM_WEEKDAYS",
+        "OPEN_SATURDAY",
         "PARCEL_COLLECT"
       ]
     },
@@ -168355,15 +168705,15 @@
       "phone": "(07) 4083 2800",
       "fax": "(07)4083 2812",
       "address": {
-        "line1": "X",
+        "line1": "Lot 41 School Rd",
         "line2": null,
         "suburb": "SAIBAI ISLAND",
         "state": "QLD",
         "postcode": "4875",
         "country": "Australia"
       },
-      "lat": -9.37771475,
-      "lon": 142.6213445,
+      "lat": -9.37804272,
+      "lon": 142.62118142,
       "trading_hours": {
         "MON": {
           "open": "13:30",
@@ -181057,8 +181407,8 @@
       "id": "542459_PO",
       "type": "PO",
       "name": "Smithfield Post Office",
-      "phone": "(08) 8254 1464",
-      "fax": "(08)8254 2451",
+      "phone": "13 13 18",
+      "fax": null,
       "address": {
         "line1": "Munno Para Sc",
         "line2": "Shop 17",
@@ -181556,7 +181906,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -186558,6 +186907,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -311521,7 +311871,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
