@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:02:41Z",
+  "generated_at": "2026-12-06T11:57:20Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
   "count": 5803,
   "count_by_type": {
@@ -122183,7 +122183,7 @@
       "phone": "(07) 3409 7220",
       "fax": "(07)3409 7220",
       "address": {
-        "line1": "9a Ballow St",
+        "line1": "6 Ballow St",
         "line2": null,
         "suburb": "AMITY",
         "state": "QLD",
@@ -285005,7 +285005,7 @@
       "phone": "(02) 6072 4263",
       "fax": null,
       "address": {
-        "line1": "Shop 4",
+        "line1": "Shop 1",
         "line2": "1 Murtagh Pl",
         "suburb": "DARTMOUTH",
         "state": "VIC",
@@ -299221,7 +299221,6 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -311871,6 +311870,7 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
+        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -327366,6 +327366,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
