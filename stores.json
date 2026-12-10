@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T16:46:53Z",
+  "generated_at": "2026-12-10T18:15:17Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5818,
+  "count": 5820,
   "count_by_type": {
     "PO": 4140,
-    "UPL": 1550,
+    "UPL": 1552,
     "OS": 89,
     "DC": 39
   },
@@ -18391,6 +18391,56 @@
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "61644884_UPL",
+      "type": "UPL",
+      "name": "Denistone East Post Office Parcel Locker",
+      "phone": "1800 422  406",
+      "fax": null,
+      "address": {
+        "line1": "Shop 1",
+        "line2": "117 North Rd",
+        "suburb": "RYDE",
+        "state": "NSW",
+        "postcode": "2112",
+        "country": "Australia"
+      },
+      "lat": -33.79507946,
+      "lon": 151.1026755,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -78048,29 +78098,26 @@
       "lon": 149.2657915,
       "trading_hours": {
         "MON": {
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "17:00"
         },
         "TUE": {
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "17:00"
         },
         "WED": {
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "17:00"
         },
         "THU": {
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "17:00"
         },
         "FRI": {
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "17:00"
         },
-        "SAT": {
-          "open": "08:00",
-          "close": "13:00"
-        },
+        "SAT": null,
         "SUN": null
       },
       "services": [
@@ -78084,9 +78131,7 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -102152,7 +102197,6 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -108807,6 +108851,106 @@
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "81506822_UPL",
+      "type": "UPL",
+      "name": "Boulevard BP Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "204-208 Hornibrook Esp",
+        "line2": null,
+        "suburb": "WOODY POINT",
+        "state": "QLD",
+        "postcode": "4019",
+        "country": "Australia"
+      },
+      "lat": -27.25557656,
+      "lon": 153.0943761,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "57230771_UPL",
+      "type": "UPL",
+      "name": "Clontarf BP Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "271-273 MacDonnell Rd",
+        "line2": null,
+        "suburb": "CLONTARF",
+        "state": "QLD",
+        "postcode": "4019",
+        "country": "Australia"
+      },
+      "lat": -27.23478844,
+      "lon": 153.0874004,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -127758,56 +127902,6 @@
       },
       "lat": -28.0030224,
       "lon": 153.4306062,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
-      ]
-    },
-    {
-      "id": "64691857_UPL",
-      "type": "UPL",
-      "name": "2237 Gold Coast Hwy Mermaid Beach Smart SPB",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "U 3",
-        "line2": "2237 Gold Coast Hwy",
-        "suburb": "MERMAID BEACH",
-        "state": "QLD",
-        "postcode": "4218",
-        "country": "Australia"
-      },
-      "lat": -28.058475,
-      "lon": 153.43846,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -265823,7 +265917,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -312117,7 +312210,7 @@
       "type": "PO",
       "name": "Herne Hill Post Office",
       "phone": "13 13 18",
-      "fax": "(08)9296 1550",
+      "fax": null,
       "address": {
         "line1": "U 2",
         "line2": "777 Great Northern Hwy",
@@ -333661,7 +333754,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
