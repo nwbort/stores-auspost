@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T18:15:17Z",
+  "generated_at": "2026-12-11T19:38:11Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5820,
+  "count": 5826,
   "count_by_type": {
-    "PO": 4140,
-    "UPL": 1552,
+    "PO": 4141,
+    "UPL": 1557,
     "OS": 89,
     "DC": 39
   },
@@ -17012,6 +17012,7 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -88672,6 +88673,56 @@
       ]
     },
     {
+      "id": "89337018_UPL",
+      "type": "UPL",
+      "name": "Richmond North Post Office Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "42 Bells Line Of Road",
+        "line2": null,
+        "suburb": "NORTH RICHMOND",
+        "state": "NSW",
+        "postcode": "2754",
+        "country": "Australia"
+      },
+      "lat": -33.58043587,
+      "lon": 150.720651,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "286985_PO",
       "type": "PO",
       "name": "COLO HEIGHTS CPA",
@@ -107336,7 +107387,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "PARCEL_PICKUP_OUTSIDE_STANDARD_HOURS",
         "POST_BILL_PAY",
@@ -131538,6 +131588,56 @@
       },
       "lat": -27.67792442,
       "lon": 152.9019466,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "45826564_UPL",
+      "type": "UPL",
+      "name": "Redbank Ampol Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "73 Brisbane Rd",
+        "line2": null,
+        "suburb": "REDBANK",
+        "state": "QLD",
+        "postcode": "4301",
+        "country": "Australia"
+      },
+      "lat": -27.60039075,
+      "lon": 152.8701013,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -276156,23 +276256,23 @@
       "trading_hours": {
         "MON": {
           "open": "07:00",
-          "close": "14:00"
+          "close": "12:00"
         },
         "TUE": {
           "open": "07:00",
-          "close": "14:00"
+          "close": "12:00"
         },
         "WED": {
           "open": "07:00",
-          "close": "14:00"
+          "close": "12:00"
         },
         "THU": {
           "open": "07:00",
-          "close": "14:00"
+          "close": "12:00"
         },
         "FRI": {
           "open": "07:00",
-          "close": "14:00"
+          "close": "12:00"
         },
         "SAT": null,
         "SUN": null
@@ -284978,7 +285078,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -312924,6 +313023,56 @@
       ]
     },
     {
+      "id": "81219829_UPL",
+      "type": "UPL",
+      "name": "Hawaiian Forrestfield Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Hawaiians Forrestfield",
+        "line2": "20 Strelitzia Ave",
+        "suburb": "FORRESTFIELD",
+        "state": "WA",
+        "postcode": "6058",
+        "country": "Australia"
+      },
+      "lat": -31.9866555,
+      "lon": 116.0092027,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "73450109_UPL",
       "type": "UPL",
       "name": "Dianella Plaza Parcel Locker",
@@ -313688,6 +313837,56 @@
       },
       "lat": -31.89648404,
       "lon": 115.9212668,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "71542199_UPL",
+      "type": "UPL",
+      "name": "Galleria SC Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Morley Shopping Centre",
+        "line2": "Shop 52",
+        "suburb": "MORLEY",
+        "state": "WA",
+        "postcode": "6062",
+        "country": "Australia"
+      },
+      "lat": -31.89807344,
+      "lon": 115.899107,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -323072,6 +323271,56 @@
       },
       "lat": -32.06772,
       "lon": 115.81654,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "85834003_UPL",
+      "type": "UPL",
+      "name": "Port Coogee Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "6 Calypso Pde",
+        "line2": null,
+        "suburb": "NORTH COOGEE",
+        "state": "WA",
+        "postcode": "6163",
+        "country": "Australia"
+      },
+      "lat": -32.1031056,
+      "lon": 115.763082,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -335468,6 +335717,50 @@
       "services": [
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_SATURDAY"
+      ]
+    },
+    {
+      "id": "622926_PO",
+      "type": "PO",
+      "name": "Warburton CPA",
+      "phone": null,
+      "fax": null,
+      "address": {
+        "line1": "76 Fourth St",
+        "line2": null,
+        "suburb": "WARBURTON",
+        "state": "WA",
+        "postcode": "6431",
+        "country": "Australia"
+      },
+      "lat": -26.13552376,
+      "lon": 126.5770244,
+      "trading_hours": {
+        "MON": {
+          "open": "14:00",
+          "close": "16:00"
+        },
+        "TUE": {
+          "open": "14:00",
+          "close": "16:00"
+        },
+        "WED": {
+          "open": "14:00",
+          "close": "16:00"
+        },
+        "THU": {
+          "open": "14:00",
+          "close": "16:00"
+        },
+        "FRI": {
+          "open": "14:00",
+          "close": "16:00"
+        },
+        "SAT": null,
+        "SUN": null
+      },
+      "services": [
+        "OPEN_BEFORE_900AM_WEEKDAYS"
       ]
     },
     {
