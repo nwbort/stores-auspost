@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T19:17:12Z",
+  "generated_at": "2026-12-15T23:10:41Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5829,
+  "count": 5831,
   "count_by_type": {
     "PO": 4141,
-    "UPL": 1560,
+    "UPL": 1562,
     "OS": 89,
     "DC": 39
   },
@@ -20294,56 +20294,6 @@
       ]
     },
     {
-      "id": "93031754_UPL",
-      "type": "UPL",
-      "name": "Eastwood Rowe Street Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "53-71 Rowe St",
-        "line2": null,
-        "suburb": "EASTWOOD",
-        "state": "NSW",
-        "postcode": "2122",
-        "country": "Australia"
-      },
-      "lat": -33.79058951,
-      "lon": 151.0844184,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
-      ]
-    },
-    {
       "id": "238780_PO",
       "type": "PO",
       "name": "Marsfield Post Office",
@@ -26902,6 +26852,56 @@
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "61451120_UPL",
+      "type": "UPL",
+      "name": "Mason & Main Precinct Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1 Main Lane",
+        "line2": null,
+        "suburb": "MERRYLANDS",
+        "state": "NSW",
+        "postcode": "2160",
+        "country": "Australia"
+      },
+      "lat": -33.83513444,
+      "lon": 150.9873786,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -74500,7 +74500,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_AFTER_500PM_WEEKDAYS",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "PARCEL_PICKUP_OUTSIDE_STANDARD_HOURS",
         "POST_BILL_PAY",
@@ -102554,6 +102553,7 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -136299,6 +136299,56 @@
       ]
     },
     {
+      "id": "40959575_UPL",
+      "type": "UPL",
+      "name": "Highfields Motel Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "21 Gladswood Dr",
+        "line2": null,
+        "suburb": "HIGHFIELDS",
+        "state": "QLD",
+        "postcode": "4352",
+        "country": "Australia"
+      },
+      "lat": -27.46570025,
+      "lon": 151.9504662,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "460728_PO",
       "type": "PO",
       "name": "Highfields Post Office",
@@ -144843,7 +144893,7 @@
       "type": "PO",
       "name": "Dayboro Post Office",
       "phone": "13 13 18",
-      "fax": "(07)3425 1260",
+      "fax": null,
       "address": {
         "line1": "26 Williams St",
         "line2": null,
@@ -150984,7 +151034,7 @@
       "id": "407468_PO",
       "type": "PO",
       "name": "Mundubbera Post Office",
-      "phone": "(07) 4165 4447",
+      "phone": "13 13 18",
       "fax": "(07)4165 4974",
       "address": {
         "line1": "73 Lyons St",
@@ -156191,7 +156241,7 @@
       "type": "PO",
       "name": "Yeppoon Post Office",
       "phone": "13 13 18",
-      "fax": "(07)3011 4061",
+      "fax": null,
       "address": {
         "line1": "Shop 30",
         "line2": "42 Park St",
@@ -162598,8 +162648,8 @@
       "phone": "13 13 18",
       "fax": "(07)4766 3970",
       "address": {
-        "line1": "Gf Clinical Practice Building (Bldg 500)",
-        "line2": "150 Angus Smith Drive",
+        "line1": "James Cook University",
+        "line2": "150 Angus Smith Dr",
         "suburb": "DOUGLAS",
         "state": "QLD",
         "postcode": "4814",
@@ -174447,6 +174497,56 @@
       ]
     },
     {
+      "id": "33924772_UPL",
+      "type": "UPL",
+      "name": "West Lakes Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "113 West Lakes Bvd",
+        "line2": null,
+        "suburb": "WEST LAKES",
+        "state": "SA",
+        "postcode": "5021",
+        "country": "Australia"
+      },
+      "lat": -34.87683446,
+      "lon": 138.4927967,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "535224_PO",
       "type": "PO",
       "name": "Grange Post Office",
@@ -184355,6 +184455,7 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -197222,6 +197323,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -200598,6 +200700,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -243828,7 +243931,7 @@
       "phone": "(03) 9827 3614",
       "fax": "(03)9824 0918",
       "address": {
-        "line1": "Shop 1",
+        "line1": "U 1",
         "line2": "589 Malvern Rd",
         "suburb": "TOORAK",
         "state": "VIC",
@@ -244820,6 +244923,56 @@
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "78421799_UPL",
+      "type": "UPL",
+      "name": "1601 Malvern Road Glen Iris Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1601 Malvern Rd",
+        "line2": null,
+        "suburb": "GLEN IRIS",
+        "state": "VIC",
+        "postcode": "3146",
+        "country": "Australia"
+      },
+      "lat": -37.85419889,
+      "lon": 145.0514878,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -267541,20 +267694,20 @@
       "phone": "(03) 5343 2224",
       "fax": null,
       "address": {
-        "line1": "428-440 High St",
+        "line1": "412 High St",
         "line2": null,
         "suburb": "LEARMONTH",
         "state": "VIC",
         "postcode": "3352",
         "country": "Australia"
       },
-      "lat": -37.42014456,
-      "lon": 143.71360728,
+      "lat": -37.42096233,
+      "lon": 143.71478124,
       "trading_hours": {
         "MON": null,
         "TUE": {
-          "open": "09:30",
-          "close": "15:00"
+          "open": "16:00",
+          "close": "20:00"
         },
         "WED": {
           "open": "09:30",
@@ -267571,7 +267724,9 @@
         "SAT": null,
         "SUN": null
       },
-      "services": []
+      "services": [
+        "OPEN_AFTER_500PM_WEEKDAYS"
+      ]
     },
     {
       "id": "336794_PO",
@@ -314022,56 +314177,6 @@
       ]
     },
     {
-      "id": "71542199_UPL",
-      "type": "UPL",
-      "name": "Galleria SC Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "Morley Shopping Centre",
-        "line2": "Shop 52",
-        "suburb": "MORLEY",
-        "state": "WA",
-        "postcode": "6062",
-        "country": "Australia"
-      },
-      "lat": -31.89807344,
-      "lon": 115.899107,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
-      ]
-    },
-    {
       "id": "638821_PO",
       "type": "PO",
       "name": "Morley Post Office",
@@ -321567,6 +321672,7 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -330775,7 +330881,7 @@
       "id": "633246_PO",
       "type": "PO",
       "name": "Cuballing Post Office",
-      "phone": "(08) 08 9887 5507",
+      "phone": "(08) 9887 5507",
       "fax": null,
       "address": {
         "line1": "121 Ridley St",
@@ -334153,6 +334259,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
