@@ -1,14 +1,64 @@
 {
-  "generated_at": "2026-12-16T14:27:06Z",
+  "generated_at": "2026-12-17T09:54:53Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5832,
+  "count": 5838,
   "count_by_type": {
+    "UPL": 1569,
     "PO": 4141,
-    "UPL": 1563,
     "OS": 89,
     "DC": 39
   },
   "stores": [
+    {
+      "id": "78934814_UPL",
+      "type": "UPL",
+      "name": "Jesmond Central Pacel Locker",
+      "phone": "1800422406",
+      "fax": null,
+      "address": {
+        "line1": "30 Blue Gum Rd",
+        "line2": null,
+        "suburb": "JESMOND",
+        "state": "",
+        "postcode": "2299",
+        "country": null
+      },
+      "lat": -32.90226113,
+      "lon": 151.6897979,
+      "trading_hours": {
+        "MON": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "TUE": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "WED": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "20:00"
+        },
+        "FRI": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "SAT": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "SUN": {
+          "open": "10:00",
+          "close": "16:00"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
     {
       "id": "236208_PO",
       "type": "PO",
@@ -92845,6 +92895,56 @@
       ]
     },
     {
+      "id": "90084053_UPL",
+      "type": "UPL",
+      "name": "Blackheath Post Office Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Shop 7",
+        "line2": "23-25 Govetts Leap Rd",
+        "suburb": "BLACKHEATH",
+        "state": "NSW",
+        "postcode": "2785",
+        "country": "Australia"
+      },
+      "lat": -33.63623144,
+      "lon": 150.285672,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "268672_PO",
       "type": "PO",
       "name": "Oberon Post Office",
@@ -112133,7 +112233,6 @@
       "services": [
         "100_POINT_CHECK_VERIFICATION",
         "ATO_INDIVIDUAL_TFN_SERVICES",
-        "AUSTRALIAN_PASSPORT",
         "AUSTRALIA_POST_EVERYDAY_MASTERCARD",
         "AUSTRALIA_POST_GIFT_CARD_MASTERCARD",
         "AUSTRALIA_POST_TRAVEL_PLATINUM_MASTERCARD",
@@ -128137,6 +128236,56 @@
       ]
     },
     {
+      "id": "64691857_UPL",
+      "type": "UPL",
+      "name": "2237 Gold Coast Hwy Mermaid Beach Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "U 3",
+        "line2": "2237 Gold Coast Hwy",
+        "suburb": "MERMAID BEACH",
+        "state": "QLD",
+        "postcode": "4218",
+        "country": "Australia"
+      },
+      "lat": -28.058475,
+      "lon": 153.43846,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "81984607_UPL",
       "type": "UPL",
       "name": "2713 Gold Coast Highway Broadbeach Smart SPB",
@@ -137080,6 +137229,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -144662,6 +144812,7 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
+        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
@@ -168033,7 +168184,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -182946,6 +183096,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -200750,7 +200901,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -213276,7 +213426,7 @@
       "type": "PO",
       "name": "Bridport Post Office",
       "phone": "(03) 6356 1122",
-      "fax": "(03)6356 1122",
+      "fax": null,
       "address": {
         "line1": "89 Main St",
         "line2": null,
@@ -234367,6 +234517,56 @@
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE",
         "WORKING_WITH_CHILDREN_CHECK_VIC"
+      ]
+    },
+    {
+      "id": "41955117_UPL",
+      "type": "UPL",
+      "name": "Plenty Valley Westfield PL",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Plenty Valley Shopping Centre",
+        "line2": "415 McDonalds Rd",
+        "suburb": "415 MCDONALDS RD",
+        "state": "VIC",
+        "postcode": "3082",
+        "country": "Australia"
+      },
+      "lat": -37.65160235,
+      "lon": 145.06638509,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -263174,6 +263374,56 @@
       ]
     },
     {
+      "id": "41874597_UPL",
+      "type": "UPL",
+      "name": "Ponderosa Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "465 Raglan Pde",
+        "line2": null,
+        "suburb": "WARRNAMBOOL",
+        "state": "VIC",
+        "postcode": "3280",
+        "country": "Australia"
+      },
+      "lat": -36.70562888,
+      "lon": 144.3157488,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "362650_PO",
       "type": "PO",
       "name": "Warrnambool East Post Office",
@@ -264099,6 +264349,56 @@
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE",
         "WORKING_WITH_CHILDREN_CHECK_VIC"
+      ]
+    },
+    {
+      "id": "45510472_UPL",
+      "type": "UPL",
+      "name": "Hamilton Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "161 Thompson St",
+        "line2": null,
+        "suburb": "HAMILTON",
+        "state": "VIC",
+        "postcode": "3300",
+        "country": "Australia"
+      },
+      "lat": -37.74133367,
+      "lon": 142.0208053,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -267741,7 +268041,7 @@
       "id": "306990_PO",
       "type": "PO",
       "name": "LEARMONTH CPA",
-      "phone": "(03) 5343 2224",
+      "phone": "13 13 18",
       "fax": null,
       "address": {
         "line1": "412 High St",
@@ -325525,6 +325825,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
