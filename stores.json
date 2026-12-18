@@ -1,64 +1,14 @@
 {
-  "generated_at": "2026-12-17T09:54:53Z",
+  "generated_at": "2026-12-18T09:39:52Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5838,
+  "count": 5844,
   "count_by_type": {
-    "UPL": 1569,
     "PO": 4141,
+    "UPL": 1574,
     "OS": 89,
-    "DC": 39
+    "DC": 40
   },
   "stores": [
-    {
-      "id": "78934814_UPL",
-      "type": "UPL",
-      "name": "Jesmond Central Pacel Locker",
-      "phone": "1800422406",
-      "fax": null,
-      "address": {
-        "line1": "30 Blue Gum Rd",
-        "line2": null,
-        "suburb": "JESMOND",
-        "state": "",
-        "postcode": "2299",
-        "country": null
-      },
-      "lat": -32.90226113,
-      "lon": 151.6897979,
-      "trading_hours": {
-        "MON": {
-          "open": "09:00",
-          "close": "17:30"
-        },
-        "TUE": {
-          "open": "09:00",
-          "close": "17:30"
-        },
-        "WED": {
-          "open": "09:00",
-          "close": "17:30"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "20:00"
-        },
-        "FRI": {
-          "open": "09:00",
-          "close": "17:30"
-        },
-        "SAT": {
-          "open": "09:00",
-          "close": "16:00"
-        },
-        "SUN": {
-          "open": "10:00",
-          "close": "16:00"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
-      ]
-    },
     {
       "id": "236208_PO",
       "type": "PO",
@@ -11980,7 +11930,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "QLD_WEAPONS_LICENSING",
@@ -12085,7 +12034,6 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -20607,6 +20555,108 @@
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "292878_DC",
+      "type": "DC",
+      "name": "Big Bash Demo Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1 Showground Rd",
+        "line2": null,
+        "suburb": "SYDNEY OLYMPIC PARK",
+        "state": "NSW",
+        "postcode": "2127",
+        "country": "Australia"
+      },
+      "lat": -33.84326873,
+      "lon": 151.06739653,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "OPEN_AFTER_500PM_WEEKDAYS",
+        "OPEN_BEFORE_900AM_WEEKDAYS",
+        "OPEN_SATURDAY"
+      ]
+    },
+    {
+      "id": "67260962_UPL",
+      "type": "UPL",
+      "name": "Big Bash Demo Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1 Showground Rd",
+        "line2": null,
+        "suburb": "SYDNEY OLYMPIC PARK",
+        "state": "NSW",
+        "postcode": "2127",
+        "country": "Australia"
+      },
+      "lat": -33.84326873,
+      "lon": 151.06739653,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -44712,6 +44762,56 @@
       ]
     },
     {
+      "id": "78934814_UPL",
+      "type": "UPL",
+      "name": "Jesmond Central Parcel Locker",
+      "phone": "1800422406",
+      "fax": null,
+      "address": {
+        "line1": "30 Blue Gum Rd",
+        "line2": null,
+        "suburb": "JESMOND",
+        "state": "NSW",
+        "postcode": "2299",
+        "country": null
+      },
+      "lat": -32.90226113,
+      "lon": 151.6897979,
+      "trading_hours": {
+        "MON": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "TUE": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "WED": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "20:00"
+        },
+        "FRI": {
+          "open": "09:00",
+          "close": "17:30"
+        },
+        "SAT": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "SUN": {
+          "open": "10:00",
+          "close": "16:00"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "236216_PO",
       "type": "PO",
       "name": "Jesmond Post Office",
@@ -46441,6 +46541,56 @@
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
+      ]
+    },
+    {
+      "id": "42014446_UPL",
+      "type": "UPL",
+      "name": "Rutherford Post Office Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "22 East Mall",
+        "line2": null,
+        "suburb": "RUTHERFORD",
+        "state": "NSW",
+        "postcode": "2320",
+        "country": "Australia"
+      },
+      "lat": -32.71645627,
+      "lon": 151.527435,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -50531,23 +50681,23 @@
       "lon": 150.61067454,
       "trading_hours": {
         "MON": {
-          "open": "09:00",
+          "open": "14:00",
           "close": "17:00"
         },
         "TUE": {
-          "open": "09:00",
+          "open": "14:00",
           "close": "17:00"
         },
         "WED": {
-          "open": "09:00",
+          "open": "14:00",
           "close": "17:00"
         },
         "THU": {
-          "open": "09:00",
+          "open": "14:00",
           "close": "17:00"
         },
         "FRI": {
-          "open": "09:00",
+          "open": "14:00",
           "close": "17:00"
         },
         "SAT": null,
@@ -118627,7 +118777,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
@@ -125794,6 +125943,56 @@
       },
       "lat": -27.86711223,
       "lon": 153.3502355,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "31206520_UPL",
+      "type": "UPL",
+      "name": "Lot 33 Masthead Way Hope Island Smart SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "Shop 2a",
+        "line2": "Lot 33 Masthead Way",
+        "suburb": "HOPE ISLAND",
+        "state": "QLD",
+        "postcode": "4212",
+        "country": "Australia"
+      },
+      "lat": -27.85331581,
+      "lon": 153.3614309,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -147813,10 +148012,7 @@
           "open": "08:30",
           "close": "17:00"
         },
-        "SAT": {
-          "open": "09:00",
-          "close": "12:00"
-        },
+        "SAT": null,
         "SUN": null
       },
       "services": [
@@ -184656,7 +184852,6 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -232104,6 +232299,56 @@
       ]
     },
     {
+      "id": "55325562_UPL",
+      "type": "UPL",
+      "name": "388 Murray Road Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "388 Murray Rd",
+        "line2": null,
+        "suburb": "PRESTON",
+        "state": "VIC",
+        "postcode": "3072",
+        "country": null
+      },
+      "lat": -37.73703739,
+      "lon": 144.9987893,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "333358_PO",
       "type": "PO",
       "name": "Gilberton Post Office",
@@ -267373,6 +267618,56 @@
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE",
         "WORKING_WITH_CHILDREN_CHECK_VIC"
+      ]
+    },
+    {
+      "id": "40830994_UPL",
+      "type": "UPL",
+      "name": "Pleasant Corner Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1319 Sturt St",
+        "line2": null,
+        "suburb": "BALLARAT CENTRAL",
+        "state": "VIC",
+        "postcode": "3350",
+        "country": "Australia"
+      },
+      "lat": -37.56014611,
+      "lon": 143.8391397,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -311922,6 +312217,7 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
