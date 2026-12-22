@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T10:38:38Z",
+  "generated_at": "2026-12-22T10:16:36Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5845,
+  "count": 5846,
   "count_by_type": {
     "PO": 4141,
-    "UPL": 1575,
+    "UPL": 1576,
     "OS": 89,
     "DC": 40
   },
@@ -20459,6 +20459,56 @@
       ]
     },
     {
+      "id": "67260962_UPL",
+      "type": "UPL",
+      "name": "Big Bash Demo Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1 Showground Rd",
+        "line2": null,
+        "suburb": "SYDNEY OLYMPIC PARK",
+        "state": "NSW",
+        "postcode": "2127",
+        "country": "Australia"
+      },
+      "lat": -33.84326873,
+      "lon": 151.06739653,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "292878_DC",
       "type": "DC",
       "name": "Big Bash Demo Parcel Locker",
@@ -20507,56 +20557,6 @@
       "services": [
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS"
-      ]
-    },
-    {
-      "id": "67260962_UPL",
-      "type": "UPL",
-      "name": "Big Bash Demo Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "1 Showground Rd",
-        "line2": null,
-        "suburb": "SYDNEY OLYMPIC PARK",
-        "state": "NSW",
-        "postcode": "2127",
-        "country": "Australia"
-      },
-      "lat": -33.84326873,
-      "lon": 151.06739653,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
       ]
     },
     {
@@ -44515,7 +44515,7 @@
       "id": "78934814_UPL",
       "type": "UPL",
       "name": "Jesmond Central Parcel Locker",
-      "phone": "1800422406",
+      "phone": "1800 422 406",
       "fax": null,
       "address": {
         "line1": "30 Blue Gum Rd",
@@ -53913,7 +53913,7 @@
       "phone": "(02) 6558 1819",
       "fax": "(02)6558 2615",
       "address": {
-        "line1": "9 Queen St",
+        "line1": "11 Queen St",
         "line2": null,
         "suburb": "GLOUCESTER",
         "state": "NSW",
@@ -83588,7 +83588,7 @@
       "phone": "(02) 6967 2525",
       "fax": "(02)6967 2341",
       "address": {
-        "line1": "119-121 High St",
+        "line1": "172 High St",
         "line2": null,
         "suburb": "HILLSTON",
         "state": "NSW",
@@ -136142,6 +136142,56 @@
       ]
     },
     {
+      "id": "38904460_UPL",
+      "type": "UPL",
+      "name": "Highfields Reddy Express Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "10526 New England Hwy",
+        "line2": null,
+        "suburb": "HIGHFIELDS",
+        "state": "QLD",
+        "postcode": "4352",
+        "country": "Australia"
+      },
+      "lat": -27.46462954,
+      "lon": 151.9525731,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "460832_PO",
       "type": "PO",
       "name": "KARARA CPA",
@@ -156324,24 +156374,24 @@
       "lon": 149.67255237,
       "trading_hours": {
         "MON": {
-          "open": "13:00",
-          "close": "17:00"
+          "open": "09:00",
+          "close": "12:00"
         },
         "TUE": {
-          "open": "13:00",
-          "close": "17:00"
+          "open": "09:00",
+          "close": "12:00"
         },
         "WED": {
-          "open": "13:00",
-          "close": "17:00"
+          "open": "09:00",
+          "close": "12:00"
         },
         "THU": {
-          "open": "13:00",
-          "close": "17:00"
+          "open": "09:00",
+          "close": "12:00"
         },
         "FRI": {
-          "open": "13:00",
-          "close": "16:00"
+          "open": "09:00",
+          "close": "12:00"
         },
         "SAT": null,
         "SUN": null
@@ -160220,7 +160270,6 @@
       },
       "services": [
         "OPEN_AFTER_500PM_WEEKDAYS",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED"
@@ -187266,7 +187315,6 @@
         "SUN": null
       },
       "services": [
-        "OPEN_AFTER_500PM_WEEKDAYS",
         "PARCEL_COLLECT"
       ]
     },
@@ -190189,7 +190237,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -200248,7 +200295,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -212964,27 +213010,27 @@
       "lon": 146.81834174,
       "trading_hours": {
         "MON": {
-          "open": "07:00",
+          "open": "09:00",
           "close": "17:00"
         },
         "TUE": {
-          "open": "07:00",
+          "open": "09:00",
           "close": "17:00"
         },
         "WED": {
-          "open": "07:00",
+          "open": "09:00",
           "close": "17:00"
         },
         "THU": {
-          "open": "07:00",
+          "open": "09:00",
           "close": "17:00"
         },
         "FRI": {
-          "open": "07:00",
+          "open": "09:00",
           "close": "17:00"
         },
         "SAT": {
-          "open": "07:30",
+          "open": "08:00",
           "close": "12:00"
         },
         "SUN": {
@@ -214397,7 +214443,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
@@ -224900,8 +224945,8 @@
           "close": "17:30"
         },
         "SAT": {
-          "open": "08:00",
-          "close": "17:30"
+          "open": "09:00",
+          "close": "17:00"
         },
         "SUN": null
       },
@@ -233553,7 +233598,7 @@
       "address": {
         "line1": "Plenty Valley Shopping Centre",
         "line2": "415 McDonalds Rd",
-        "suburb": "415 MCDONALDS RD",
+        "suburb": "MILL PARK",
         "state": "VIC",
         "postcode": "3082",
         "country": "Australia"
@@ -270646,8 +270691,8 @@
           "close": "17:00"
         },
         "SAT": {
-          "open": "08:00",
-          "close": "11:00"
+          "open": "09:00",
+          "close": "12:00"
         },
         "SUN": null
       },
@@ -285413,10 +285458,7 @@
           "open": "08:30",
           "close": "17:00"
         },
-        "SAT": {
-          "open": "09:00",
-          "close": "12:00"
-        },
+        "SAT": null,
         "SUN": null
       },
       "services": [
@@ -287190,7 +287232,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
