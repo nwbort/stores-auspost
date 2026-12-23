@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T10:16:36Z",
+  "generated_at": "2026-12-23T10:02:24Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
   "count": 5846,
   "count_by_type": {
-    "PO": 4141,
-    "UPL": 1576,
+    "PO": 4142,
+    "UPL": 1575,
     "OS": 89,
     "DC": 40
   },
@@ -29540,6 +29540,7 @@
       "services": [
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
+        "OPEN_SATURDAY",
         "PARCEL_COLLECT"
       ]
     },
@@ -38707,7 +38708,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -90287,7 +90287,6 @@
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
-        "PARCEL_PICKUP_OUTSIDE_STANDARD_HOURS",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
@@ -93469,7 +93468,6 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
-        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -134391,7 +134389,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -136021,56 +136018,6 @@
       },
       "services": [
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "PARCEL_COLLECT"
-      ]
-    },
-    {
-      "id": "40959575_UPL",
-      "type": "UPL",
-      "name": "Highfields Motel Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "21 Gladswood Dr",
-        "line2": null,
-        "suburb": "HIGHFIELDS",
-        "state": "QLD",
-        "postcode": "4352",
-        "country": "Australia"
-      },
-      "lat": -27.46570025,
-      "lon": 151.9504662,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
         "PARCEL_COLLECT"
       ]
     },
@@ -158989,6 +158936,7 @@
         "MONEY_ORDER",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
+        "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -167589,6 +167537,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -186690,7 +186639,6 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "QLD_WEAPONS_LICENSING",
         "RETURNS_PRINT_AT_POST",
@@ -194015,7 +193963,7 @@
       "id": "560294_PO",
       "type": "PO",
       "name": "Cockatoo Valley CPA",
-      "phone": "0417 884 927",
+      "phone": "0451 560 729",
       "fax": null,
       "address": {
         "line1": "251 Williamstown Rd",
@@ -194029,29 +193977,30 @@
       "lon": 138.83996043,
       "trading_hours": {
         "MON": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "06:00",
+          "close": "21:00"
         },
         "TUE": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "06:00",
+          "close": "21:00"
         },
         "WED": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "06:00",
+          "close": "21:00"
         },
         "THU": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "06:00",
+          "close": "21:00"
         },
         "FRI": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "06:00",
+          "close": "21:00"
         },
         "SAT": null,
         "SUN": null
       },
       "services": [
+        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT"
       ]
@@ -225890,6 +225839,7 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
+        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -265715,7 +265665,7 @@
       "id": "325956_PO",
       "type": "PO",
       "name": "Ballarat West Post Office",
-      "phone": "(03) 5332 2675",
+      "phone": "13 13 18",
       "fax": "(03)5332 9176",
       "address": {
         "line1": "1102 Sturt St",
@@ -303860,6 +303810,50 @@
       ]
     },
     {
+      "id": "517560_PO",
+      "type": "PO",
+      "name": "Jameson (Mantamaru) CPA",
+      "phone": "0437 559 848",
+      "fax": null,
+      "address": {
+        "line1": "Lot 9 Great Central Rd",
+        "line2": null,
+        "suburb": "NGAANYATJARRA-GILES",
+        "state": "WA",
+        "postcode": "0872",
+        "country": "Australia"
+      },
+      "lat": -25.284522,
+      "lon": 127.540982,
+      "trading_hours": {
+        "MON": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "TUE": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "WED": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "THU": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "FRI": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "SAT": null,
+        "SUN": null
+      },
+      "services": [
+        "OPEN_BEFORE_900AM_WEEKDAYS"
+      ]
+    },
+    {
       "id": "512188_PO",
       "type": "PO",
       "name": "PAPULANKUTJA CPA",
@@ -317242,7 +317236,7 @@
       "type": "PO",
       "name": "Kenwick Post Office",
       "phone": "13 13 18",
-      "fax": "(08)6261 8161",
+      "fax": "(08)6260 9772",
       "address": {
         "line1": "Kenwick Village Shopping Centre",
         "line2": "Shop 5",
@@ -325649,29 +325643,36 @@
       "lon": 115.69075386,
       "trading_hours": {
         "MON": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "07:30",
+          "close": "19:00"
         },
         "TUE": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "07:30",
+          "close": "19:00"
         },
         "WED": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "07:30",
+          "close": "19:00"
         },
         "THU": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "07:30",
+          "close": "19:00"
         },
         "FRI": {
-          "open": "09:00",
-          "close": "17:00"
+          "open": "07:30",
+          "close": "19:00"
         },
-        "SAT": null,
-        "SUN": null
+        "SAT": {
+          "open": "07:30",
+          "close": "19:00"
+        },
+        "SUN": {
+          "open": "07:30",
+          "close": "19:00"
+        }
       },
       "services": [
+        "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT"
       ]
