@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:35:34Z",
+  "generated_at": "2026-12-26T10:02:01Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
   "count": 5846,
   "count_by_type": {
@@ -20451,6 +20451,56 @@
       ]
     },
     {
+      "id": "67260962_UPL",
+      "type": "UPL",
+      "name": "Big Bash Demo Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1 Showground Rd",
+        "line2": null,
+        "suburb": "SYDNEY OLYMPIC PARK",
+        "state": "NSW",
+        "postcode": "2127",
+        "country": "Australia"
+      },
+      "lat": -33.84326873,
+      "lon": 151.06739653,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "292878_DC",
       "type": "DC",
       "name": "Big Bash Demo Parcel Locker",
@@ -20499,56 +20549,6 @@
       "services": [
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS"
-      ]
-    },
-    {
-      "id": "67260962_UPL",
-      "type": "UPL",
-      "name": "Big Bash Demo Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "1 Showground Rd",
-        "line2": null,
-        "suburb": "SYDNEY OLYMPIC PARK",
-        "state": "NSW",
-        "postcode": "2127",
-        "country": "Australia"
-      },
-      "lat": -33.84326873,
-      "lon": 151.06739653,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
       ]
     },
     {
