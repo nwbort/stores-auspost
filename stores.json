@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T11:01:48Z",
+  "generated_at": "2026-12-30T10:50:39Z",
   "source": "https://digitalapi.auspost.com.au/locations-private/v3/workcentres",
-  "count": 5848,
+  "count": 5854,
   "count_by_type": {
     "PO": 4142,
-    "UPL": 1577,
+    "UPL": 1583,
     "OS": 89,
     "DC": 40
   },
@@ -633,7 +633,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -7424,7 +7423,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -20517,56 +20515,6 @@
       ]
     },
     {
-      "id": "67260962_UPL",
-      "type": "UPL",
-      "name": "Big Bash Demo Parcel Locker",
-      "phone": "1800 422 406",
-      "fax": null,
-      "address": {
-        "line1": "1 Showground Rd",
-        "line2": null,
-        "suburb": "SYDNEY OLYMPIC PARK",
-        "state": "NSW",
-        "postcode": "2127",
-        "country": "Australia"
-      },
-      "lat": -33.84326873,
-      "lon": 151.06739653,
-      "trading_hours": {
-        "MON": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "TUE": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "WED": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "THU": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "FRI": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SAT": {
-          "open": "00:00",
-          "close": "23:59"
-        },
-        "SUN": {
-          "open": "00:00",
-          "close": "23:59"
-        }
-      },
-      "services": [
-        "PARCEL_COLLECT"
-      ]
-    },
-    {
       "id": "292878_DC",
       "type": "DC",
       "name": "Big Bash Demo Parcel Locker",
@@ -20616,6 +20564,56 @@
         "OPEN_AFTER_500PM_WEEKDAYS",
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "OPEN_SATURDAY"
+      ]
+    },
+    {
+      "id": "67260962_UPL",
+      "type": "UPL",
+      "name": "Big Bash Demo Parcel Locker",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1 Showground Rd",
+        "line2": null,
+        "suburb": "SYDNEY OLYMPIC PARK",
+        "state": "NSW",
+        "postcode": "2127",
+        "country": "Australia"
+      },
+      "lat": -33.84326873,
+      "lon": 151.06739653,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
       ]
     },
     {
@@ -33400,7 +33398,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -35196,7 +35193,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -124915,6 +124911,53 @@
       ]
     },
     {
+      "id": "53105224_UPL",
+      "type": "UPL",
+      "name": "1 BELTANA WAY SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "1 Beltana Way",
+        "line2": null,
+        "suburb": "NERANG",
+        "state": "QLD",
+        "postcode": "4211",
+        "country": "Australia"
+      },
+      "lat": -28.00079262,
+      "lon": 153.32001635,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:50"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": null
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "86964403_UPL",
       "type": "UPL",
       "name": "106 Alexander Dr Highland Park Smart Spb",
@@ -126335,6 +126378,56 @@
       ]
     },
     {
+      "id": "49238336_UPL",
+      "type": "UPL",
+      "name": "310 OLSEN AVENUE SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "310-316 Olsen Ave",
+        "line2": null,
+        "suburb": "PARKWOOD",
+        "state": "QLD",
+        "postcode": "4214",
+        "country": "Australia"
+      },
+      "lat": -27.95707015,
+      "lon": 153.38034844,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
       "id": "419768_DC",
       "type": "DC",
       "name": "Arundel Delivery Centre",
@@ -126734,6 +126827,156 @@
       },
       "lat": -27.96972446,
       "lon": 153.37576916,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "66032326_UPL",
+      "type": "UPL",
+      "name": "13 CENTRAL STREET SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "13 Central St",
+        "line2": null,
+        "suburb": "LABRADOR",
+        "state": "QLD",
+        "postcode": "4215",
+        "country": "Australia"
+      },
+      "lat": -27.94917589,
+      "lon": 153.40762762,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "39219420_UPL",
+      "type": "UPL",
+      "name": "15 MYALL STREET SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "15 Myall St",
+        "line2": null,
+        "suburb": "SOUTHPORT",
+        "state": "QLD",
+        "postcode": "4215",
+        "country": "Australia"
+      },
+      "lat": -27.98513921,
+      "lon": 153.39739952,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "39356193_UPL",
+      "type": "UPL",
+      "name": "177 GOVERNMENT ROAD SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "177 Government Rd",
+        "line2": null,
+        "suburb": "LABRADOR",
+        "state": "QLD",
+        "postcode": "4215",
+        "country": "Australia"
+      },
+      "lat": -27.94889984,
+      "lon": 153.39717414,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -127829,6 +128072,56 @@
       },
       "lat": -28.00086854,
       "lon": 153.39166989,
+      "trading_hours": {
+        "MON": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "TUE": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "WED": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "THU": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "FRI": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SAT": {
+          "open": "00:00",
+          "close": "23:59"
+        },
+        "SUN": {
+          "open": "00:00",
+          "close": "23:59"
+        }
+      },
+      "services": [
+        "PARCEL_COLLECT"
+      ]
+    },
+    {
+      "id": "55340161_UPL",
+      "type": "UPL",
+      "name": "3-5 ADMIRALTY DRIVE SPB",
+      "phone": "1800 422 406",
+      "fax": null,
+      "address": {
+        "line1": "3-5 Admiralty Dr",
+        "line2": null,
+        "suburb": "SURFERS PARADISE",
+        "state": "QLD",
+        "postcode": "4217",
+        "country": "Australia"
+      },
+      "lat": -27.98720981,
+      "lon": 153.42599691,
       "trading_hours": {
         "MON": {
           "open": "00:00",
@@ -131697,7 +131990,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -163660,6 +163952,7 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -177050,7 +177343,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -177460,7 +177752,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
         "PO_BOXES_AVAILABLE",
@@ -201785,7 +202076,6 @@
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_QLD",
         "NATIONAL_POLICE_CERTIFICATE_APPLICATION_FORM_WA",
         "OPEN_BEFORE_900AM_WEEKDAYS",
-        "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "PARCEL_PICKUP_OUTSIDE_STANDARD_HOURS",
         "POST_BILL_PAY",
@@ -299367,7 +299657,6 @@
         "OPEN_SATURDAY",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
-        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
@@ -329250,6 +329539,7 @@
         "OPEN_BEFORE_900AM_WEEKDAYS",
         "PARCEL_COLLECT",
         "POST_BILL_PAY",
+        "PO_BOXES_AVAILABLE",
         "PO_BOXES_INSTALLED",
         "RETURNS_PRINT_AT_POST",
         "TRAVEL_INSURANCE"
